@@ -5,7 +5,7 @@
 ![Band](https://img.shields.io/badge/band-868%20MHz-green)
 ![MCU](https://img.shields.io/badge/MCU-RP2040%20%2B%20SX1262-lightgrey)
 ![Firmware](https://img.shields.io/badge/firmware-coming%20soon-orange)
-![License](https://img.shields.io/badge/license-TBD-lightgrey)
+![License](https://img.shields.io/badge/license-CERN--OHL--P--v2-green)
 
 An **M.2 LoRa companion card for laptops**. It plugs into an M.2 slot (B-key)
 and talks to the host over USB 2.0 — no internal wiring, no M.2-to-USB adapter
@@ -110,4 +110,9 @@ Viktor Kašný — hardware design. Contributions/issues welcome once the repo g
 
 ## License
 
-TBD — license selection is tracked in the [CHANGELOG](CHANGELOG.md).
+Licensed under the **CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P)** — see [LICENSE](LICENSE).
+
+In plain terms: you are free to use, modify, manufacture and **sell** boards
+based on this design, including commercially. The only conditions are the ones
+in the licence (keep the copyright and licence notices with redistributed
+design files). An express patent grant is included.

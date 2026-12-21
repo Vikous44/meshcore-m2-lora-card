@@ -11,7 +11,6 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Next PCB revision (see `documentation/next_revision_notes.md`)
 - First assembled & tested board
 - Compliance assessment (868 MHz ISM)
-- License selection
 
 ## [0.1.0] - 2026-12-21
 
@@ -25,3 +24,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Custom Wio-SX1262 symbol / footprint / 3D model library, now with portable
   `${KIPRJMOD}`-relative paths so the project opens from any clone location
 - Block diagram, reference datasheets, next-revision notes (`documentation/`)
+- CERN-OHL-P v2 license (permissive — free to make, modify and sell)
