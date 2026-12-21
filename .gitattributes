@@ -23,3 +23,7 @@
 *.stp binary
 *.step binary
 *.zip binary
+*.uf2 binary
+*.bin binary
+*.hex binary
+*.elf binary

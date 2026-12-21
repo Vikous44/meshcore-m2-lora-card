@@ -4,7 +4,7 @@
 ![Form factor](https://img.shields.io/badge/form%20factor-M.2%203042%20B--key-blue)
 ![Band](https://img.shields.io/badge/band-868%20MHz-green)
 ![MCU](https://img.shields.io/badge/MCU-RP2040%20%2B%20SX1262-lightgrey)
-![Firmware](https://img.shields.io/badge/firmware-coming%20soon-orange)
+![Firmware](https://img.shields.io/badge/firmware-tested%20on%20hardware-green)
 ![License](https://img.shields.io/badge/license-CERN--OHL--P--v2-green)
 
 An **M.2 LoRa companion card for laptops**. It plugs into an M.2 slot (B-key)
@@ -12,7 +12,9 @@ and talks to the host over USB 2.0 — no internal wiring, no M.2-to-USB adapter
 needed. Designed for **MeshCore** (works with the Meshy MeshCore app) and
 **Meshtastic**-style mesh networking at **868 MHz** (EU).
 
-![PCB block diagram](documentation/pcbDiagramSimple.png)
+<img src="images/20261206_204610.jpg" width="380" alt="The card, top side"> <img src="images/20261206_205541.jpg" width="380" alt="The card installed in a Dell laptop">
+
+![Block diagram](documentation/pcbDiagramSimple.jpg)
 
 ## Specifications
 
@@ -50,11 +52,18 @@ SATA, UIM/SIM and control pins are left unconnected.
 | 3 | SWCLK | RP2040 pin 24 |
 | 4 | +3.3 V | |
 
+### Antenna
+
+The SX1262 module brings RF out on its own U.FL (IPEX) connector. The card does
+**not** use the laptop's built-in WWAN/4G antennas — and shouldn't: 868 MHz
+LoRa is far from the cellular bands those antennas are tuned for. Attach a
+dedicated 868 MHz antenna (U.FL pigtail + whip/patch) to the module's connector.
+
 ## Repository layout
 
 ```
 ├── README.md / CHANGELOG.md
-├── firmware/                  # planned — USB CDC + SX1262 driver (not started)
+├── firmware/                  # prebuilt UF2 (tested) + flashing guide
 ├── hardware/
 │   ├── design/kicad/          # KiCad 10 project + custom Wio-SX1262 library
 │   ├── bom/                   # bill of materials (Mouser)
@@ -63,7 +72,7 @@ SATA, UIM/SIM and control pins are left unconnected.
 │   └── test-results/          # reserved
 ├── documentation/
 │   ├── README.md              # index — where everything lives
-│   ├── pcbDiagramSimple.*     # block diagram (drawio + png)
+│   ├── pcbDiagramSimple.*     # block diagram (drawio + jpg)
 │   ├── next_revision_notes.md # known issues for the next PCB spin
 │   ├── repo_layout_plan.txt   # rationale for this structure
 │   └── reference/             # datasheets & reference schematic
@@ -91,16 +100,22 @@ radio NRST): see [documentation/next_revision_notes.md](documentation/next_revis
 
 ## Firmware
 
-Not started yet — placeholder in [`firmware/`](firmware/README.md).
-Plan: USB CDC serial to the host + SX1262 driver on the RP2040, targeting
-MeshCore / Meshtastic.
+A prebuilt companion-radio firmware image is included and **tested working on
+this hardware** (Dell laptop, card in the M.2 slot). RP2040 / RadioLib-based,
+built with BUSY=GP8 and NSS=GP1 — matching this card's wiring.
+
+- Image, flashing instructions: [`firmware/README.md`](firmware/README.md)
+- Short version: **SW2 is the BOOTSEL button** (pulls QSPI_SS low through R6) —
+  hold SW2, pulse SW1, drop the `.uf2` onto the `RPI-RP2` drive.
+
+Firmware source and license attribution are still to be documented.
 
 ## Status
 
 - [x] Schematic & PCB layout (KiCad 10)
 - [x] Gerber package generated
-- [ ] Firmware
-- [ ] First assembled & tested board
+- [x] Firmware — prebuilt image included, tested working (Dell laptop)
+- [x] First assembled & tested board
 - [ ] Next PCB revision (see next-revision notes)
 - [ ] Compliance assessment (868 MHz ISM)
 

@@ -5,11 +5,24 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Prebuilt firmware image `firmware/PicoW_companion_radio_usb-busy8-nss1.uf2`
+  (tested working on hardware), with flashing instructions — SW2 acts as the
+  BOOTSEL button via QSPI_SS/R6.
+- Board photos in `images/` (top view; installed in a Dell laptop).
+- Antenna note in README: dedicated U.FL/IPEX antenna required; the laptop's
+  built-in WWAN/4G antennas are not used (different frequency band).
+
+### Changed
+
+- PCB diagram re-exported as JPG (`documentation/pcbDiagramSimple.jpg`).
+- `.gitattributes`: `.uf2`, `.bin`, `.hex`, `.elf` treated as binary.
+
 ### Planned
 
-- Firmware: USB CDC + SX1262 driver for MeshCore / Meshtastic on the RP2040
+- Firmware source + license attribution in repo
 - Next PCB revision (see `documentation/next_revision_notes.md`)
-- First assembled & tested board
 - Compliance assessment (868 MHz ISM)
 
 ## [0.1.0] - 2026-12-21
