@@ -1,0 +1,69 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="bCr-Ncq6GoaThF1tujgE">
+    <mxGraphModel dx="988" dy="577" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-DPzG9K_th-aGIxRky0p-13" edge="1" parent="1" source="-DPzG9K_th-aGIxRky0p-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;elbow=vertical;" target="-DPzG9K_th-aGIxRky0p-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-14" connectable="0" parent="-DPzG9K_th-aGIxRky0p-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="SPI" vertex="1">
+          <mxGeometry relative="1" x="0.0729" y="2" as="geometry">
+            <mxPoint y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="rp2040" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-5" edge="1" parent="1" source="-DPzG9K_th-aGIxRky0p-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="-DPzG9K_th-aGIxRky0p-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-6" connectable="0" parent="-DPzG9K_th-aGIxRky0p-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="USB" vertex="1">
+          <mxGeometry relative="1" x="-0.0316" y="2" as="geometry">
+            <mxPoint y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-2" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;wwan m2 interface&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="wio-sx1262 module" vertex="1">
+          <mxGeometry height="60" width="120" x="590" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-5" edge="1" parent="1" source="-DPzG9K_th-aGIxRky0p-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="-DPzG9K_th-aGIxRky0p-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-18" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="12mhz crystal&lt;br&gt;NX3225GA-12MHZ-STD-CRG-2" vertex="1">
+          <mxGeometry height="80" width="80" x="310" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-29" edge="1" parent="1" source="-DPzG9K_th-aGIxRky0p-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;" target="-DPzG9K_th-aGIxRky0p-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-30" connectable="0" parent="-DPzG9K_th-aGIxRky0p-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="QSPI" vertex="1">
+          <mxGeometry relative="1" x="-0.2622" y="-1" as="geometry">
+            <mxPoint x="18" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-DPzG9K_th-aGIxRky0p-26" parent="1" style="whiteSpace=wrap;html=1;" value="SPI Flash&lt;div&gt;W25Q16JV&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="440" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-2" edge="1" parent="1" source="q_7VnankFlH_U16KUiu3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;startArrow=classic;startFill=1;" target="-DPzG9K_th-aGIxRky0p-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-6" connectable="0" parent="q_7VnankFlH_U16KUiu3-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="USB" vertex="1">
+          <mxGeometry relative="1" x="-0.2956" y="-1" as="geometry">
+            <mxPoint x="7" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="rp2040" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-3" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;perimeter=cloudPerimeter;" value="Meshtastic/&lt;div&gt;meshcore&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="q_7VnankFlH_U16KUiu3-4" edge="1" parent="1" source="-DPzG9K_th-aGIxRky0p-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.433;entryY=0.136;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;" target="q_7VnankFlH_U16KUiu3-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

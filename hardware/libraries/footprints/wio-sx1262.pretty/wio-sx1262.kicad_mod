@@ -1,0 +1,332 @@
+(footprint "wio-sx1262"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "12-SMD Module")
+	(tags "Integrated Circuit")
+	(property "Reference" "IC**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "61c54f6b-f901-431c-9398-682db9884fbf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "wio-sx1262"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "51c6b5df-f370-494f-8428-9dd3aadec8d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f39093a0-66dd-47e1-8ae4-37c0d496f8f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f57739ec-06a9-4a7d-a7f1-1add95f9b926")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.82 -5.5)
+		(end -4.49 -5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3d68bc31-c3b3-4b7f-850a-03ded4e70fb4")
+	)
+	(fp_line
+		(start -5.82 5.5)
+		(end -5.82 -5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "442e0477-9ac1-43b6-b557-5cd02be93fad")
+	)
+	(fp_line
+		(start -5.49 5.5)
+		(end -5.82 5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "861ada4a-29bb-4173-8b22-fea634744ddf")
+	)
+	(fp_line
+		(start -4.49 7.1)
+		(end -4.49 7.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a1a1522c-4ab9-4fe1-8954-2ccfa20acf06")
+	)
+	(fp_line
+		(start -4.49 7.2)
+		(end -4.49 7.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3b1a237-07d0-45fa-99f5-0c46a4220905")
+	)
+	(fp_line
+		(start 1.51 -5.5)
+		(end 5.82 -5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a4e5595-351c-44ea-aff9-6bbf2734d7ea")
+	)
+	(fp_line
+		(start 5.82 -5.5)
+		(end 5.82 5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82f3ccbb-4b2a-4964-b374-8f40e79e4607")
+	)
+	(fp_line
+		(start 5.82 5.5)
+		(end 5.51 5.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cc785b28-9353-4ef1-bed5-a96e90e6fef5")
+	)
+	(fp_arc
+		(start -4.49 7.1)
+		(mid -4.44 7.15)
+		(end -4.49 7.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6af91bae-2cab-4964-a8c8-3372711dac92")
+	)
+	(fp_arc
+		(start -4.49 7.2)
+		(mid -4.54 7.15)
+		(end -4.49 7.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a21667d-1578-4c56-a386-5be10ec65065")
+	)
+	(fp_line
+		(start -6.82 -7.6)
+		(end 6.82 -7.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e1ed0f87-2770-4ae9-81ab-34a9251d91af")
+	)
+	(fp_line
+		(start -6.82 7.6)
+		(end -6.82 -7.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "46106ba6-2144-4819-ab99-8ea5388807a6")
+	)
+	(fp_line
+		(start 6.82 -7.6)
+		(end 6.82 7.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "164fa93c-27c7-4e9d-b697-79d5cc5ce690")
+	)
+	(fp_line
+		(start 6.82 7.6)
+		(end -6.82 7.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "42375a5f-732c-4470-bce1-77456143f189")
+	)
+	(fp_line
+		(start -5.82 -5.5)
+		(end 5.82 -5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31ca9101-bda4-4943-b8c7-46f269f6967a")
+	)
+	(fp_line
+		(start -5.82 5.5)
+		(end -5.82 -5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3487887-9363-4877-a272-0f3d000d750c")
+	)
+	(fp_line
+		(start 5.82 -5.5)
+		(end 5.82 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fea9173c-75d9-491e-9ea1-a7315fc9fb79")
+	)
+	(fp_line
+		(start 5.82 5.5)
+		(end -5.82 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b446b15-2c5d-4abb-a717-16f510d95eaf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "36d8c1e9-9b11-4320-b585-37a84c05100a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.49 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dc44c2af-9e48-404a-a1d0-d53844778a51")
+	)
+	(pad "2" smd rect
+		(at -3.22 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8539a5a5-8705-4045-960a-9cd5a997301b")
+	)
+	(pad "3" smd rect
+		(at -1.95 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4fc2bfe2-6911-49bb-ad82-2db4f56abf1c")
+	)
+	(pad "4" smd rect
+		(at -0.68 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b1ab4ac4-ba50-4353-9c3d-0dc5e423118d")
+	)
+	(pad "5" smd rect
+		(at 0.59 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6ee3e4c7-bcc1-4be0-89ce-f5af71d6ba82")
+	)
+	(pad "6" smd rect
+		(at 1.86 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8afd8835-8713-4740-b7a7-8a329bdec30c")
+	)
+	(pad "7" smd rect
+		(at 3.13 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e4efdf36-a4a2-4bfd-99f7-b800fdc88f6d")
+	)
+	(pad "8" smd rect
+		(at 4.4 5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5ec8febc-1d60-4a00-bea9-cf143722bbc2")
+	)
+	(pad "9" smd rect
+		(at 0.59 -5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e8595c07-f06b-4ebf-abb4-00a1f5ed6525")
+	)
+	(pad "10" smd rect
+		(at -0.68 -5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fea4475d-9add-4a66-858a-8d2aac4d563e")
+	)
+	(pad "11" smd rect
+		(at -1.95 -5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d2bb37de-e182-4e1e-a258-47409dd64d35")
+	)
+	(pad "12" smd rect
+		(at -3.22 -5.5)
+		(size 0.6 2.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "065a0142-0862-431a-b964-cccf99cfe53c")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/3d/wio-sx1262.stp"
+		(offset
+			(xyz -5.8 -5.5 0.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

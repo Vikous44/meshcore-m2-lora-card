@@ -1,0 +1,35 @@
+m2-lora/
+│
+├── README.md
+├── LICENSE
+├── CHANGELOG.md
+│
+├── hardware/
+│   ├── design/
+│   │   └── kicad/
+│   │       ├── m2-lora.kicad_pro
+│   │       ├── m2-lora.kicad_sch
+│   │       ├── m2-lora.kicad_pcb
+│   │       └── libraries/
+│   │
+│   ├── bom/
+│   ├── manufacturing/
+│   ├── mechanical/
+│   └── test-results/
+│
+├── documentation/
+│   ├── architecture.md
+│   ├── electrical-design.md
+│   ├── pinout.md
+│   ├── assembly.md
+│   └── troubleshooting.md
+│
+├── compliance/
+│   ├── requirements.md
+│   ├── risk-assessment.md
+│   ├── test-reports/
+│   └── declarations/
+│
+└── releases/
+    ├── REV-A/
+    └── REV-B/
