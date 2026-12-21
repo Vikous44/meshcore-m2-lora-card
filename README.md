@@ -62,6 +62,7 @@ SATA, UIM/SIM and control pins are left unconnected.
 │   ├── mechanical/            # reserved
 │   └── test-results/          # reserved
 ├── documentation/
+│   ├── README.md              # index — where everything lives
 │   ├── pcbDiagramSimple.*     # block diagram (drawio + png)
 │   ├── next_revision_notes.md # known issues for the next PCB spin
 │   ├── repo_layout_plan.txt   # rationale for this structure
