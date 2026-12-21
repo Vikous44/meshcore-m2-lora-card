@@ -1,51 +1,112 @@
-# WWAN-B — M.2 LoRa Companion Card (RP2040 + SX1262, 868 MHz)
+# MeshCore M.2 LoRa Card (WWAN-B)
 
-M.2 (B-key) LoRa card that plugs into an M.2 slot inside a laptop and talks to the
-host over USB. Designed as a MeshCore / Meshtastic companion radio — usable with the
-Meshy MeshCore app.
+![KiCad](https://img.shields.io/badge/KiCad-10.0-F0B428)
+![Form factor](https://img.shields.io/badge/form%20factor-M.2%203042%20B--key-blue)
+![Band](https://img.shields.io/badge/band-868%20MHz-green)
+![MCU](https://img.shields.io/badge/MCU-RP2040%20%2B%20SX1262-lightgrey)
+![Firmware](https://img.shields.io/badge/firmware-coming%20soon-orange)
+![License](https://img.shields.io/badge/license-TBD-lightgrey)
+
+An **M.2 LoRa companion card for laptops**. It plugs into an M.2 slot (B-key)
+and talks to the host over USB 2.0 — no internal wiring, no M.2-to-USB adapter
+needed. Designed for **MeshCore** (works with the Meshy MeshCore app) and
+**Meshtastic**-style mesh networking at **868 MHz** (EU).
 
 ![PCB block diagram](documentation/pcbDiagramSimple.png)
 
-## Hardware
+## Specifications
 
-| Block            | Part                                            |
-|------------------|-------------------------------------------------|
-| MCU              | RP2040 (Raspberry Pi SC0914 module)             |
-| LoRa transceiver | Seeed Wio-SX1262 (SX1262)                       |
-| QSPI flash       | W25Q32RV, 32 Mbit (RP2040 flash)                |
-| Host interface   | USB (27 Ω series termination)                   |
-| Frequency band   | 868 MHz (EU)                                    |
+| | |
+|---|---|
+| MCU | Raspberry Pi RP2040 (QFN-56) |
+| Flash | W25Q32RV, 32 Mbit serial flash (RP2040 storage) |
+| Radio | Seeed Wio-SX1262 module (SX1262), 868 MHz |
+| Host interface | USB 2.0 via M.2 edge (27 Ω series termination) |
+| Power | 3.3 V from the M.2 slot |
+| Form factor | M.2 3042 (30 × 42 mm), B-key |
+| PCB | 2-layer, generated with KiCad 10.0.8 |
+| Debug | 1×4 1.0 mm header (see pinout below) |
+
+## Connectivity
+
+The card uses only the USB 2.0 + power pins of the M.2 B-key edge; all PCIe,
+SATA, UIM/SIM and control pins are left unconnected.
+
+**J2 — M.2 3042 B-key edge connector (used pins):**
+
+| M.2 pin(s) | Signal | Connection |
+|---|---|---|
+| 2, 4, 70, 72, 74 | +3.3 V | Slot power rail |
+| 3, 5, 11, 27, 33, 39, 45, 51, 57, 71, 73 | GND | Ground |
+| 7 | USB_D+ | → 27 Ω (R3) → RP2040 `USB_DP` |
+| 9 | USB_D− | → 27 Ω (R2) → RP2040 `USB_DM` |
+
+**J1 — 1×4 header, 1.0 mm pitch (debug/power access):**
+
+| Pin | Net | Notes |
+|---|---|---|
+| 1 | SWCLK | RP2040 pin 24 |
+| 2 | GND | |
+| 3 | DVDD | RP2040 pin 23 (core rail tap) |
+| 4 | +3.3 V | |
 
 ## Repository layout
 
 ```
-wwan_B/
-├── documentation/
-│   ├── BOM.txt, BOM_digidkey.txt   # bill of materials
-│   ├── pcbDiagramSimple.drawio/.png # PCB block diagram
-│   └── reference/                  # datasheets & reference schematics
+├── README.md / CHANGELOG.md
+├── firmware/                  # planned — USB CDC + SX1262 driver (not started)
 ├── hardware/
-│   ├── gerber/B_B/ (+ B_B.zip)     # Gerber drill/package files, rev B
-│   ├── libraries/                  # custom Wio-SX1262 symbol/footprint/3D model
-│   └── wwan_lora_rp2040/           # KiCad project (schematic + PCB)
-├── firmware/                       # (planned — not added yet)
-├── images/
-├── future_plan.txt                 # revision notes / TODO for next PCB spin
-└── info.txt
+│   ├── design/kicad/          # KiCad 10 project + custom Wio-SX1262 library
+│   ├── bom/                   # bill of materials (Mouser)
+│   ├── manufacturing/gerbers/ # gerber + drill package (generated 2026-11-12)
+│   ├── mechanical/            # reserved
+│   └── test-results/          # reserved
+├── documentation/
+│   ├── pcbDiagramSimple.*     # block diagram (drawio + png)
+│   ├── next_revision_notes.md # known issues for the next PCB spin
+│   ├── repo_layout_plan.txt   # rationale for this structure
+│   └── reference/             # datasheets & reference schematic
+├── compliance/                # reserved (868 MHz ISM assessment)
+└── releases/                  # reserved (REV-A/, REV-B/ snapshots)
 ```
+
+## Opening the project
+
+1. Install **KiCad 10.0** or newer.
+2. Open `hardware/design/kicad/wwan_lora_rp2040.kicad_pro`.
+3. The custom `wio-sx1262` symbol and footprint libraries load automatically —
+   all library paths are `${KIPRJMOD}`-relative, so the project works from any
+   clone location.
+
+## Manufacturing
+
+Gerbers (KiCad 10.0.8, 2026-11-12) are in `hardware/manufacturing/gerbers/`
+(F/B copper, mask, paste, silkscreen, edge cuts, PTH/NPTH drill, plus the
+original `B_B.zip` package kept locally). Board: 30 × 42 mm, M.2 B-key notch,
+2-layer. Order the BOM from `hardware/bom/`.
+
+Known issues being fixed in the next revision (clearance violations, GND mesh,
+radio NRST): see [documentation/next_revision_notes.md](documentation/next_revision_notes.md).
 
 ## Firmware
 
-Not started yet. A `firmware/` directory will be added later — planned: USB CDC
-+ SX1262 driver on the RP2040 for MeshCore / Meshtastic.
+Not started yet — placeholder in [`firmware/`](firmware/README.md).
+Plan: USB CDC serial to the host + SX1262 driver on the RP2040, targeting
+MeshCore / Meshtastic.
 
-## Project status
+## Status
 
-- [x] Schematic & PCB layout (KiCad)
-- [x] Gerbers generated (rev B)
+- [x] Schematic & PCB layout (KiCad 10)
+- [x] Gerber package generated
 - [ ] Firmware
-- [ ] Assembled / tested board
+- [ ] First assembled & tested board
+- [ ] Next PCB revision (see next-revision notes)
+- [ ] Compliance assessment (868 MHz ISM)
+
+## Author
+
+Viktor Kašný — hardware design. Contributions/issues welcome once the repo goes public.
 
 ## License
 
-TBD.
+TBD — license selection is tracked in the [CHANGELOG](CHANGELOG.md).

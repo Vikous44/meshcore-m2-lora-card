@@ -37,6 +37,7 @@ build/
 # NOTE: *.elf/*.bin/*.hex are NOT ignored on purpose — prebuilt firmware
 # releases are often committed. If you'd rather not track them, add them here.
 
-# --- Archives (gerbers are tracked unpacked) ---
-# hardware/gerber/B_B.zip is intentionally tracked; adjust if you change your mind:
-# *.zip
+# --- Archives ---
+# Old gerber location (superseded by hardware/manufacturing/gerbers/);
+# only the redundant B_B.zip package lives here now.
+hardware/gerber/

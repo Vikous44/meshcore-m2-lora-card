@@ -318,7 +318,7 @@
 		(uuid "065a0142-0862-431a-b964-cccf99cfe53c")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/3d/wio-sx1262.stp"
+	(model "${KIPRJMOD}libraries/3d/wio-sx1262.stp"
 		(offset
 			(xyz -5.8 -5.5 0.5)
 		)

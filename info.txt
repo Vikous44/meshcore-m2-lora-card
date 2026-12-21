@@ -1,1 +1,0 @@
-This is a m2_b meshcore/meshtastic lora card. It communicates over usb from inside of the laptop. It can be used with meshy meshcore app. It uses rp2040 + sx1262. Its made for 868mhz frequency.

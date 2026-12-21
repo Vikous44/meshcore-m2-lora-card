@@ -1,0 +1,25 @@
+# Keep text files LF in the repo so gerbers/KiCad files never get CRLF-mangled
+# on checkout (some fab CAM tools and diff viewers dislike CRLF).
+* text=auto eol=lf
+
+*.kicad_pro text
+*.kicad_sch text
+*.kicad_pcb text
+*.kicad_prl text
+*.kicad_sym text
+*.kicad_mod text
+*.gbr text
+*.drl text
+*.gbrjob text
+*.txt text
+*.md text
+*.csv text
+
+# Binary assets — never touch
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.stp binary
+*.step binary
+*.zip binary

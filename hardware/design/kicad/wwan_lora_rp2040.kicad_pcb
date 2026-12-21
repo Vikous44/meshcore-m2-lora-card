@@ -5546,7 +5546,7 @@
 			(uuid "1110554c-f7ac-4ecf-bd29-ba4438ce7b87")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/3d/wio-sx1262.stp"
+		(model "${KIPRJMOD}libraries/3d/wio-sx1262.stp"
 			(offset
 				(xyz -5.8 -5.5 0.5)
 			)

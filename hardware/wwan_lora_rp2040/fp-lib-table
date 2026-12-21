@@ -1,6 +1,0 @@
-(fp_lib_table
-	(version 7)
-	(lib (name "114993390") (type "KiCad") (uri "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/footprints/114993390.pretty") (options "") (descr ""))
-	(lib (name "wio-sx1262") (type "KiCad") (uri "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/footprints/wio-sx1262.pretty") (options "") (descr ""))
-	(lib (name "wio-sx1262") (type "KiCad") (uri "C:/Users/vikyk/Documents/Projects/Meshcore_companion_m2/wwan/hardware/libraries/footprints/wio-sx1262.pretty") (options "") (descr ""))
-)
