@@ -41,13 +41,13 @@ SATA, UIM/SIM and control pins are left unconnected.
 | 7 | USB_D+ | → 27 Ω (R3) → RP2040 `USB_DP` |
 | 9 | USB_D− | → 27 Ω (R2) → RP2040 `USB_DM` |
 
-**J1 — 1×4 header, 1.0 mm pitch (debug/power access):**
+**J1 — 1×4 header, 1.0 mm pitch (SWD debug / power access):**
 
 | Pin | Net | Notes |
 |---|---|---|
-| 1 | SWCLK | RP2040 pin 24 |
+| 1 | SWDIO | RP2040 pin 25 |
 | 2 | GND | |
-| 3 | DVDD | RP2040 pin 23 (core rail tap) |
+| 3 | SWCLK | RP2040 pin 24 |
 | 4 | +3.3 V | |
 
 ## Repository layout

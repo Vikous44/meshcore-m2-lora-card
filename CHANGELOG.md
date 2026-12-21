@@ -14,6 +14,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.1.0] - 2026-12-21
 
+### Fixed
+- Corrected J1 pinout in README: pin 1 is SWDIO (RP2040 pin 25), pin 3 is
+  SWCLK (RP2040 pin 24) — verified against the PCB netlist; J1 is a proper
+  SWD debug header (earlier table had the pins transposed).
+- Gerber job file (`.gbrjob`) revision field: placeholder "rev?" set to
+  "rev. A", matching the schematic title block.
+
 ### Added
 
 - Repository structure per `documentation/repo_layout_plan.txt`
