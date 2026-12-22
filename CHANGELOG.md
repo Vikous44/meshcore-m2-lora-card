@@ -18,6 +18,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - PCB diagram re-exported as JPG (`documentation/pcbDiagramSimple.jpg`).
 - `.gitattributes`: `.uf2`, `.bin`, `.hex`, `.elf` treated as binary.
+- README: board photos and block diagram are no longer embedded — the image
+  files stay in the repo (`images/`, `documentation/`), just not on the front
+  page.
+- Firmware flashing guide: noted that a blank board enters BOOTSEL
+  (USB boot, `RPI-RP2` drive) automatically on first power-up — no SW2 needed.
+
+### Removed
+
+- Empty placeholder dirs `hardware/mechanical/` and `hardware/test-results/`
+  (references updated in README and `documentation/repo_layout_plan.txt`).
 
 ### Planned
 

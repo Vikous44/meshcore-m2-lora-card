@@ -12,10 +12,6 @@ and talks to the host over USB 2.0 — no internal wiring, no M.2-to-USB adapter
 needed. Designed for **MeshCore** (works with the Meshy MeshCore app) and
 **Meshtastic**-style mesh networking at **868 MHz** (EU).
 
-<img src="images/20261206_204610.jpg" width="380" alt="The card, top side"> <img src="images/20261206_205541.jpg" width="380" alt="The card installed in a Dell laptop">
-
-![Block diagram](documentation/pcbDiagramSimple.jpg)
-
 ## Specifications
 
 | | |
@@ -67,9 +63,7 @@ dedicated 868 MHz antenna (U.FL pigtail + whip/patch) to the module's connector.
 ├── hardware/
 │   ├── design/kicad/          # KiCad 10 project + custom Wio-SX1262 library
 │   ├── bom/                   # bill of materials (Mouser)
-│   ├── manufacturing/gerbers/ # gerber + drill package (generated 2026-11-12)
-│   ├── mechanical/            # reserved
-│   └── test-results/          # reserved
+│   └── manufacturing/gerbers/ # gerber + drill package (generated 2026-11-12)
 ├── documentation/
 │   ├── README.md              # index — where everything lives
 │   ├── pcbDiagramSimple.*     # block diagram (drawio + jpg)

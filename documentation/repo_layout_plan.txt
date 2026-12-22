@@ -13,9 +13,7 @@ m2-lora/
 │   │       └── libraries/
 │   │
 │   ├── bom/
-│   ├── manufacturing/
-│   ├── mechanical/
-│   └── test-results/
+│   └── manufacturing/
 │
 ├── documentation/
 │   ├── architecture.md

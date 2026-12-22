@@ -29,6 +29,12 @@ QSPI_SS (the RP2040's flash chip-select) to GND through R6 (1 kΩ), with R5
 is low, flash boot is skipped and the chip enters USB boot mode, appearing as
 a mass-storage drive.
 
+> **First boot (blank board):** a board with no firmware in flash — e.g. a
+> fresh, never-flashed card — enters BOOTSEL (USB boot mode) automatically on
+> the first power-up. The boot ROM finds nothing to boot from, so the card
+> shows up as the **RPI-RP2** drive on its own; you can drag the `.uf2` onto it
+> straight away without holding SW2.
+
 1. Make sure the card is powered (installed in the host, or on the bench supply).
 2. Hold **SW2**, press and release **SW1** (RUN/reset), then release SW2.
 3. The RP2040 shows up as a USB drive named **RPI-RP2**.
