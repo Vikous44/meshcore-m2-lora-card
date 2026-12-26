@@ -13,7 +13,7 @@ Where things live — and what's still to come.
 | KiCad project | [`../hardware/design/kicad/`](../hardware/design/kicad/) — open `wwan_lora_rp2040.kicad_pro` with KiCad 10+ |
 | Custom library | [`../hardware/design/kicad/libraries/`](../hardware/design/kicad/libraries/) — Wio-SX1262 symbol/footprint/3D, `${KIPRJMOD}`-relative |
 | Reference datasheets | [`reference/`](reference/) — RP2040 (Pico), W25Q32, reference schematic |
-| Firmware | [`../firmware/`](../firmware/README.md) — prebuilt UF2s, MeshCore build variant, flashing guide |
+| Firmware | [`../firmware/`](../firmware/README.md) — prebuilt UF2 (tested working), MeshCore build variant, flashing guide |
 | Repo structure rationale | [`repo_layout_plan.txt`](repo_layout_plan.txt) |
 
 ## Planned (not written yet)

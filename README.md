@@ -90,15 +90,11 @@ original `B_B.zip` package kept locally). Board: 30 × 42 mm, M.2 B-key notch,
 
 ## Firmware
 
-Two prebuilt companion-radio firmware images are included:
-
-- `M2_LoRa_Card_companion_radio_usb.uf2` — built from the bundled MeshCore
-  board variant (`firmware/platformio-variant/m2_lora_card/`) with this card's
-  exact pinout, including the GP22 RF-switch control. Compile-verified; not
-  yet bench-tested.
-- `PicoW_companion_radio_usb-busy8-nss1.uf2` — built from MeshCore's official
-  Pico W variant with manual pin edits (BUSY=GP8, NSS=GP1). **Tested working
-  on this hardware** (Dell laptop, card in the M.2 slot). Kept as a fallback.
+A prebuilt companion-radio firmware image is included and **tested working on
+this hardware** (Dell laptop, card in the M.2 slot):
+`M2_LoRa_Card_companion_radio_usb.uf2` — built from the bundled MeshCore board
+variant (`firmware/platformio-variant/m2_lora_card/`) with this card's exact
+pinout, including the GP22 RF-switch control.
 
 You can also build your own firmware from the bundled variant — instructions
 in [`firmware/README.md`](firmware/README.md). Short flashing version:

@@ -12,10 +12,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `M2_LoRa_Card_companion_radio_usb` (instructions in `firmware/README.md`).
   Pinout derived from the schematic netlist; RF switch control on GP22.
 - Prebuilt firmware image `firmware/M2_LoRa_Card_companion_radio_usb.uf2`
-  built from that variant; the legacy PicoW-based image is kept as a fallback.
-- Prebuilt firmware image `firmware/PicoW_companion_radio_usb-busy8-nss1.uf2`
-  (tested working on hardware), with flashing instructions — SW2 acts as the
-  BOOTSEL button via QSPI_SS/R6.
+  built from that variant — **bench-tested working** on real hardware
+  2026-12-26.
+- Firmware flashing instructions — SW2 acts as the BOOTSEL button via
+  QSPI_SS/R6.
 - Board photos in `images/` (top view; installed in a Dell laptop).
 - Antenna note in README: dedicated U.FL/IPEX antenna required; the laptop's
   built-in WWAN/4G antennas are not used (different frequency band).
@@ -32,6 +32,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 
+- Legacy firmware image `firmware/PicoW_companion_radio_usb-busy8-nss1.uf2` —
+  superseded by the variant build `M2_LoRa_Card_companion_radio_usb.uf2`
+  (bench-tested working 2026-12-26).
 - Empty placeholder dirs `hardware/mechanical/` and `hardware/test-results/`
   (references updated in README and `documentation/repo_layout_plan.txt`).
 

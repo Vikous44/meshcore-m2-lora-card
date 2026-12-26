@@ -6,8 +6,7 @@ Firmware images and build instructions for the card's RP2040.
 
 | File | Description |
 |------|-------------|
-| `M2_LoRa_Card_companion_radio_usb.uf2` | **Recommended image.** Built from the bundled MeshCore board variant (`platformio-variant/m2_lora_card/`) — MeshCore companion-radio-USB firmware with the card's exact pinout compiled in. |
-| `PicoW_companion_radio_usb-busy8-nss1.uf2` | Legacy image — MeshCore's official `rpi_picow` (Raspberry Pi Pico W) variant with manual pin edits (BUSY=GP8, NSS=GP1). **Tested working** on hardware 2026-12-21. Kept as a fallback in case the variant build misbehaves. |
+| `M2_LoRa_Card_companion_radio_usb.uf2` | MeshCore companion-radio-USB firmware built from the bundled board variant (`platformio-variant/m2_lora_card/`) — the card's exact pinout compiled in. **Tested working** on real hardware 2026-12-26. |
 | `platformio-variant/m2_lora_card/` | MeshCore board variant for this card — pin definitions and board class derived from the KiCad schematic netlist. See [Building your own firmware](#building-your-own-firmware). |
 
 The firmware is **MeshCore companion-radio-USB**: the RP2040 enumerates over USB
@@ -18,18 +17,8 @@ Verified properties of `M2_LoRa_Card_companion_radio_usb.uf2` (built 2026-12-26)
 
 - Valid UF2 container, RP2040 family ID (`0xE48BFF56`) present
 - 1,015,296 bytes; RAM 38.7 %, flash 31.6 % used
-- Compile- and link-verified with the bundled variant; **not yet bench-tested**
-  on a card — that is why the legacy image above is kept alongside it
-
-Verified properties of `PicoW_companion_radio_usb-busy8-nss1.uf2` (checked 2026-12-21):
-
-- Valid UF2 container, RP2040 family ID (`0xE48BFF56`)
-- RadioLib 7.7.1.0 based; built against the Raspberry Pi Pico W platform
-  (contains CYW43 WiFi driver strings — the card itself has no WiFi chip,
-  those parts are unused)
-- 1,015,808 bytes
-
-**Tested working** on real hardware: card installed in a Dell laptop's M.2 slot.
+- **Tested working on real hardware 2026-12-26** — card installed in a Dell
+  laptop's M.2 slot
 
 ## Building your own firmware
 
