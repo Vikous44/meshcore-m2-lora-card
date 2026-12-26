@@ -1,0 +1,14 @@
+Component	        Part				        Value			    Use				                                        Link
+U1                  SC0914(13) (rp2040)         --                  Mani MCU                                                https://cz.mouser.com/en/ProductDetail/Raspberry-Pi/SC091413?qs=sGAEpiMZZMtOXy69nW9rMzi0HQqtpnEtFC5mqZGq0%2FAlLjAw1%2F9hUw%3D%3D
+U2		            W25Q32RVCSJQ TR 	        32m			        RP2040 flash memmory		                            https://cz.mouser.com/en/ProductDetail/Winbond/W25Q32RVCSJQ-TR?qs=fQuHqd5sRUhSxBzfWRjdfQ%3D%3D
+U3                  114993390 (wio-sx1262)      868mhz              lora transiever                                         https://cz.mouser.com/en/ProductDetail/Seeed-Studio/114993390?qs=sGAEpiMZZMu3sxpa5v1qrhdDUCfhlUZ4c21NyXTqp1M%3D
+Y1		            NX3225GA-12MHZ-STD-CRG-2    12 MHz			    MCU clock			                                    https://cz.mouser.com/en/ProductDetail/NDK/NX3225GA-12MHZ-STD-CRG-2?qs=w%2Fv1CP2dgqoRB9b4zEbU%252BQ%3D%3D
+C1, C2	            06033U100JAT2A		        10 pF       		Capacitors of Y1		                                https://cz.mouser.com/en/ProductDetail/KYOCERA-AVX/06033U100JAT2A?qs=EbDiPP9peV8Sbv3MdTNFBg%3D%3D
+C3,C4,C5,C8,C14     0603YC104K4T4A			    100nF			    C3: U2 power supply filter C4,5,8: DVDD,IOVDD - GND     https://cz.mouser.com/en/ProductDetail/KYOCERA-AVX/0603YC104K4T4A?qs=Cej1j9ztgjEkPqVJkA4Bng%3D%3D
+c9-13               -||-                        -||-                -||-                                                    -||-
+C6,7                CC0603KRX5R6BB105           1µF                 C6: VREG_IN - GND C7: VREG_OUT - GND                    https://cz.mouser.com/en/ProductDetail/YAGEO/CC0603KRX5R6BB105?qs=AgBp2OyFlx8iHyWRvunEYQ%3D%3D
+C15                 KGM15CR50J106MM             10µF                U3 power filter                                         https://cz.mouser.com/en/ProductDetail/KYOCERA-AVX/KGM15CR50J106MM?qs=sGAEpiMZZMsh%252B1woXyUXj17cMikWvs6%2F0CvX%2FPP0Gnk%3D
+R1, R6	            CR0603-FX-1001EPF		    1k			        Resistor Y1 - XOUT		                                https://cz.mouser.com/en/ProductDetail/Bourns/CR0603-FX-1001EPF?qs=By6Nw2ByBD05dhJIAdUBQQ%3D%3D
+R2, R3              WR06X270 JTL                27r                 USB resistors                                           https://cz.mouser.com/en/ProductDetail/Walsin/WR06X270-JTL?qs=1w%252B2sDiFrrEdEJ%252B7BfMJgQ%3D%3D
+R4, R5              CR0603AFX-1002EAS           10k                 Reset pin pullup, Boot pullup                           https://cz.mouser.com/en/ProductDetail/Bourns/CR0603AFX-1002EAS?qs=sGAEpiMZZMtlubZbdhIBIJFGDp18fIDT%252B6rJRZixye4%3D
+SW1, SW2            PTS815SJM250SMTR LFS        --                  Reset button                                            https://cz.mouser.com/en/ProductDetail/CK/PTS815SJM250SMTR-LFS?qs=sGAEpiMZZMtFyPk3yBMYYBJ5B9XZN4KBz78RYK5SZrw%3D
