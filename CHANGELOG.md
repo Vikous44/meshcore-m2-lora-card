@@ -7,6 +7,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- MeshCore board variant `firmware/platformio-variant/m2_lora_card/` — copy it
+  into a MeshCore checkout's `variants/` directory and build the environment
+  `M2_LoRa_Card_companion_radio_usb` (instructions in `firmware/README.md`).
+  Pinout derived from the schematic netlist; RF switch control on GP22.
+- Prebuilt firmware image `firmware/M2_LoRa_Card_companion_radio_usb.uf2`
+  built from that variant; the legacy PicoW-based image is kept as a fallback.
 - Prebuilt firmware image `firmware/PicoW_companion_radio_usb-busy8-nss1.uf2`
   (tested working on hardware), with flashing instructions — SW2 acts as the
   BOOTSEL button via QSPI_SS/R6.

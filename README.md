@@ -59,7 +59,7 @@ dedicated 868 MHz antenna (U.FL pigtail + whip/patch) to the module's connector.
 
 ```
 ├── README.md / CHANGELOG.md
-├── firmware/                  # prebuilt UF2 (tested) + flashing guide
+├── firmware/                  # UF2 images + MeshCore build variant + flashing guide
 ├── hardware/
 │   ├── design/kicad/          # KiCad 10 project + custom Wio-SX1262 library
 │   ├── bom/                   # bill of materials (Mouser)
@@ -90,21 +90,31 @@ original `B_B.zip` package kept locally). Board: 30 × 42 mm, M.2 B-key notch,
 
 ## Firmware
 
-A prebuilt companion-radio firmware image is included and **tested working on
-this hardware** (Dell laptop, card in the M.2 slot). RP2040 / RadioLib-based,
-built with BUSY=GP8 and NSS=GP1 — matching this card's wiring.
+Two prebuilt companion-radio firmware images are included:
 
-- Image, flashing instructions: [`firmware/README.md`](firmware/README.md)
-- Short version: **SW2 is the BOOTSEL button** (pulls QSPI_SS low through R6) —
-  hold SW2, pulse SW1, drop the `.uf2` onto the `RPI-RP2` drive.
+- `M2_LoRa_Card_companion_radio_usb.uf2` — built from the bundled MeshCore
+  board variant (`firmware/platformio-variant/m2_lora_card/`) with this card's
+  exact pinout, including the GP22 RF-switch control. Compile-verified; not
+  yet bench-tested.
+- `PicoW_companion_radio_usb-busy8-nss1.uf2` — built from MeshCore's official
+  Pico W variant with manual pin edits (BUSY=GP8, NSS=GP1). **Tested working
+  on this hardware** (Dell laptop, card in the M.2 slot). Kept as a fallback.
 
-Firmware source and license attribution are still to be documented.
+You can also build your own firmware from the bundled variant — instructions
+in [`firmware/README.md`](firmware/README.md). Short flashing version:
+**SW2 is the BOOTSEL button** (pulls QSPI_SS low through R6) — hold SW2,
+pulse SW1, drop the `.uf2` onto the `RPI-RP2` drive.
+
+The firmware is built from the [MeshCore project](https://github.com/meshcore-dev/MeshCore)
+(MIT license); this repo ships the board-variant configuration.
 
 ## Status
 
 - [x] Schematic & PCB layout (KiCad 10)
 - [x] Gerber package generated
 - [x] Firmware — prebuilt image included, tested working (Dell laptop)
+- [x] MeshCore board variant — build your own firmware
+  (`firmware/platformio-variant/m2_lora_card/`)
 - [x] First assembled & tested board
 - [ ] Next PCB revision
 - [ ] Compliance assessment (868 MHz ISM)
