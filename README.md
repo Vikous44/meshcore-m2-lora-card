@@ -106,7 +106,7 @@ The firmware is built from the [MeshCore project](https://github.com/meshcore-de
 
 ## Author
 
-Viktor Kašný — hardware design. Contributions/issues welcome once the repo goes public.
+Viktor Kašný — hardware design. Contributions and issues welcome.
 
 ## License
 
