@@ -67,7 +67,6 @@ dedicated 868 MHz antenna (U.FL pigtail + whip/patch) to the module's connector.
 ├── documentation/
 │   ├── README.md              # index — where everything lives
 │   ├── pcbDiagramSimple.*     # block diagram (drawio + jpg)
-│   ├── next_revision_notes.md # known issues for the next PCB spin
 │   ├── repo_layout_plan.txt   # rationale for this structure
 │   └── reference/             # datasheets & reference schematic
 ├── compliance/                # reserved (868 MHz ISM assessment)
@@ -89,9 +88,6 @@ Gerbers (KiCad 10.0.8, 2026-11-12) are in `hardware/manufacturing/gerbers/`
 original `B_B.zip` package kept locally). Board: 30 × 42 mm, M.2 B-key notch,
 2-layer. Order the BOM from `hardware/bom/`.
 
-Known issues being fixed in the next revision (clearance violations, GND mesh,
-radio NRST): see [documentation/next_revision_notes.md](documentation/next_revision_notes.md).
-
 ## Firmware
 
 A prebuilt companion-radio firmware image is included and **tested working on
@@ -110,7 +106,7 @@ Firmware source and license attribution are still to be documented.
 - [x] Gerber package generated
 - [x] Firmware — prebuilt image included, tested working (Dell laptop)
 - [x] First assembled & tested board
-- [ ] Next PCB revision (see next-revision notes)
+- [ ] Next PCB revision
 - [ ] Compliance assessment (868 MHz ISM)
 
 ## Author

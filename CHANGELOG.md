@@ -32,7 +32,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Planned
 
 - Firmware source + license attribution in repo
-- Next PCB revision (see `documentation/next_revision_notes.md`)
+- Next PCB revision
 - Compliance assessment (868 MHz ISM)
 
 ## [0.1.0] - 2026-12-21
