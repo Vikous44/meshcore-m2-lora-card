@@ -104,17 +104,6 @@ pulse SW1, drop the `.uf2` onto the `RPI-RP2` drive.
 The firmware is built from the [MeshCore project](https://github.com/meshcore-dev/MeshCore)
 (MIT license); this repo ships the board-variant configuration.
 
-## Status
-
-- [x] Schematic & PCB layout (KiCad 10)
-- [x] Gerber package generated
-- [x] Firmware — prebuilt image included, tested working (Dell laptop)
-- [x] MeshCore board variant — build your own firmware
-  (`firmware/platformio-variant/m2_lora_card/`)
-- [x] First assembled & tested board
-- [ ] Next PCB revision
-- [ ] Compliance assessment (868 MHz ISM)
-
 ## Author
 
 Viktor Kašný — hardware design. Contributions/issues welcome once the repo goes public.

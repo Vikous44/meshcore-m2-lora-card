@@ -22,6 +22,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- README: removed the status checklist section — it listed aspirational items
+  (next revision, compliance) that don't reflect actual project state.
 - PCB diagram re-exported as JPG (`documentation/pcbDiagramSimple.jpg`).
 - `.gitattributes`: `.uf2`, `.bin`, `.hex`, `.elf` treated as binary.
 - README: board photos and block diagram are no longer embedded — the image

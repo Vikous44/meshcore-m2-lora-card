@@ -6,7 +6,7 @@ Where things live — and what's still to come.
 
 | Topic | Where |
 |---|---|
-| Overview, specs, pinouts, status | [`../README.md`](../README.md) |
+| Overview, specs, pinouts | [`../README.md`](../README.md) |
 | Block diagram | [`pcbDiagramSimple.jpg`](pcbDiagramSimple.jpg) (editable source: `pcbDiagramSimple.drawio`) |
 | Bill of materials | [`../hardware/bom/BOM.txt`](../hardware/bom/BOM.txt) (Mouser links; `BOM_digidkey.txt` is the same list) |
 | Gerbers / drill | [`../hardware/manufacturing/gerbers/`](../hardware/manufacturing/gerbers/) (KiCad 10.0.8, generated 2026-11-12) |
